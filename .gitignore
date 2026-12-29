@@ -1,0 +1,10 @@
+# Dataset (62 MB, keep local — see README "Run the dashboard")
+APL_Logistics.csv
+data/
+*.csv
+!outputs/*.md
+
+__pycache__/
+*.pyc
+.streamlit/secrets.toml
+.DS_Store

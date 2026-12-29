@@ -1,0 +1,883 @@
+{
+  "dataset": {
+    "raw_rows": 180519,
+    "dup_or_invalid_dropped": 0,
+    "clean_rows": 180519,
+    "customers": 20652,
+    "products": 118,
+    "categories": 50,
+    "countries_order": 164
+  },
+  "kpis": {
+    "total_revenue": 36784734.31,
+    "total_profit": 3966902.9699999997,
+    "profit_margin_pct": 10.784101188741193,
+    "avg_profit_per_order": 21.974988616156747,
+    "loss_making_share_pct": 18.714927514555253,
+    "total_discount": 3730378.4,
+    "avg_discount_rate_pct": 10.166819005201669
+  },
+  "by_segment": [
+    {
+      "Customer Segment": "Consumer",
+      "revenue": 19095789.79,
+      "profit": 2073487.67,
+      "orders": 93504,
+      "margin_pct": 10.86
+    },
+    {
+      "Customer Segment": "Corporate",
+      "revenue": 11168406.63,
+      "profit": 1202574.96,
+      "orders": 54789,
+      "margin_pct": 10.77
+    },
+    {
+      "Customer Segment": "Home Office",
+      "revenue": 6520537.89,
+      "profit": 690840.34,
+      "orders": 32226,
+      "margin_pct": 10.59
+    }
+  ],
+  "by_market": [
+    {
+      "Market": "Europe",
+      "revenue": 10872396.6,
+      "profit": 1169442.96,
+      "orders": 50252,
+      "margin_pct": 10.76
+    },
+    {
+      "Market": "LATAM",
+      "revenue": 10277612.64,
+      "profit": 1123321.61,
+      "orders": 51594,
+      "margin_pct": 10.93
+    },
+    {
+      "Market": "Pacific Asia",
+      "revenue": 8273743.58,
+      "profit": 857753.44,
+      "orders": 41260,
+      "margin_pct": 10.37
+    },
+    {
+      "Market": "USCA",
+      "revenue": 5066528.61,
+      "profit": 564313.78,
+      "orders": 25799,
+      "margin_pct": 11.14
+    },
+    {
+      "Market": "Africa",
+      "revenue": 2294452.88,
+      "profit": 252071.18,
+      "orders": 11614,
+      "margin_pct": 10.99
+    }
+  ],
+  "by_region": [
+    {
+      "Order Region": "Western Europe",
+      "revenue": 5894380.66,
+      "profit": 625446.08,
+      "orders": 27109,
+      "margin_pct": 10.61
+    },
+    {
+      "Order Region": "Central America",
+      "revenue": 5665711.99,
+      "profit": 616341.57,
+      "orders": 28341,
+      "margin_pct": 10.88
+    },
+    {
+      "Order Region": "South America",
+      "revenue": 2960881.35,
+      "profit": 335154.4,
+      "orders": 14935,
+      "margin_pct": 11.32
+    },
+    {
+      "Order Region": "Northern Europe",
+      "revenue": 2155830.61,
+      "profit": 233450.6,
+      "orders": 9792,
+      "margin_pct": 10.83
+    },
+    {
+      "Order Region": "Southern Europe",
+      "revenue": 2047918.78,
+      "profit": 230829.23,
+      "orders": 9431,
+      "margin_pct": 11.27
+    },
+    {
+      "Order Region": "Southeast Asia",
+      "revenue": 1932495.53,
+      "profit": 211342.82,
+      "orders": 9539,
+      "margin_pct": 10.94
+    },
+    {
+      "Order Region": "Oceania",
+      "revenue": 2016654.16,
+      "profit": 201478.02,
+      "orders": 10148,
+      "margin_pct": 9.99
+    },
+    {
+      "Order Region": "Caribbean",
+      "revenue": 1651019.3,
+      "profit": 171825.64,
+      "orders": 8318,
+      "margin_pct": 10.41
+    },
+    {
+      "Order Region": "South Asia",
+      "revenue": 1553680.89,
+      "profit": 165703.9,
+      "orders": 7731,
+      "margin_pct": 10.67
+    },
+    {
+      "Order Region": "West of USA ",
+      "revenue": 1571415.93,
+      "profit": 164940.66,
+      "orders": 7993,
+      "margin_pct": 10.5
+    },
+    {
+      "Order Region": "East of USA",
+      "revenue": 1371111.96,
+      "profit": 156263.3,
+      "orders": 6915,
+      "margin_pct": 11.4
+    },
+    {
+      "Order Region": "Eastern Asia",
+      "revenue": 1486401.31,
+      "profit": 147368.01,
+      "orders": 7280,
+      "margin_pct": 9.91
+    },
+    {
+      "Order Region": "US Center ",
+      "revenue": 1151355.75,
+      "profit": 131094.23,
+      "orders": 5887,
+      "margin_pct": 11.39
+    },
+    {
+      "Order Region": "West Asia",
+      "revenue": 1174671.76,
+      "profit": 118815.41,
+      "orders": 6009,
+      "margin_pct": 10.11
+    },
+    {
+      "Order Region": "South of  USA ",
+      "revenue": 785783.93,
+      "profit": 88114.88,
+      "orders": 4045,
+      "margin_pct": 11.21
+    }
+  ],
+  "by_category": [
+    {
+      "Category Name": "Fishing",
+      "revenue": 6929653.5,
+      "profit": 756220.76,
+      "orders": 17325,
+      "margin_pct": 10.91
+    },
+    {
+      "Category Name": "Cleats",
+      "revenue": 4431942.66,
+      "profit": 494636.92,
+      "orders": 24551,
+      "margin_pct": 11.16
+    },
+    {
+      "Category Name": "Camping & Hiking",
+      "revenue": 4118425.42,
+      "profit": 427455.57,
+      "orders": 13729,
+      "margin_pct": 10.38
+    },
+    {
+      "Category Name": "Cardio Equipment",
+      "revenue": 3694843.2,
+      "profit": 383011.1,
+      "orders": 12487,
+      "margin_pct": 10.37
+    },
+    {
+      "Category Name": "Women's Apparel",
+      "revenue": 3147800.0,
+      "profit": 350421.03,
+      "orders": 21035,
+      "margin_pct": 11.13
+    },
+    {
+      "Category Name": "Water Sports",
+      "revenue": 3113844.6,
+      "profit": 325146.96,
+      "orders": 15540,
+      "margin_pct": 10.44
+    },
+    {
+      "Category Name": "Indoor/Outdoor Games",
+      "revenue": 2888993.94,
+      "profit": 318451.43,
+      "orders": 19298,
+      "margin_pct": 11.02
+    },
+    {
+      "Category Name": "Men's Footwear",
+      "revenue": 2891757.54,
+      "profit": 311902.82,
+      "orders": 22246,
+      "margin_pct": 10.79
+    },
+    {
+      "Category Name": "Shop By Sport",
+      "revenue": 1309522.02,
+      "profit": 129813.96,
+      "orders": 10984,
+      "margin_pct": 9.91
+    },
+    {
+      "Category Name": "Computers",
+      "revenue": 663000.0,
+      "profit": 69656.81,
+      "orders": 442,
+      "margin_pct": 10.51
+    },
+    {
+      "Category Name": "Electronics",
+      "revenue": 371034.64,
+      "profit": 40891.38,
+      "orders": 3156,
+      "margin_pct": 11.02
+    },
+    {
+      "Category Name": "Garden",
+      "revenue": 257768.72,
+      "profit": 33443.01,
+      "orders": 484,
+      "margin_pct": 12.97
+    },
+    {
+      "Category Name": "Cameras ",
+      "revenue": 267607.68,
+      "profit": 30289.8,
+      "orders": 592,
+      "margin_pct": 11.32
+    },
+    {
+      "Category Name": "Children's Clothing",
+      "revenue": 232829.2,
+      "profit": 27178.1,
+      "orders": 652,
+      "margin_pct": 11.67
+    },
+    {
+      "Category Name": "Crafts",
+      "revenue": 223356.32,
+      "profit": 25531.17,
+      "orders": 484,
+      "margin_pct": 11.43
+    }
+  ],
+  "by_department": [
+    {
+      "Department Name": "Fan Shop",
+      "revenue": 17113870.54,
+      "profit": 1834155.43,
+      "orders": 66861,
+      "margin_pct": 10.72
+    },
+    {
+      "Department Name": "Apparel",
+      "revenue": 7976255.08,
+      "profit": 881882.93,
+      "orders": 48998,
+      "margin_pct": 11.06
+    },
+    {
+      "Department Name": "Golf",
+      "revenue": 4609028.22,
+      "profit": 497523.56,
+      "orders": 33220,
+      "margin_pct": 10.79
+    },
+    {
+      "Department Name": "Footwear",
+      "revenue": 4006498.77,
+      "profit": 410222.5,
+      "orders": 14525,
+      "margin_pct": 10.24
+    },
+    {
+      "Department Name": "Outdoors",
+      "revenue": 1253351.44,
+      "profit": 145251.46,
+      "orders": 9686,
+      "margin_pct": 11.59
+    },
+    {
+      "Department Name": "Technology",
+      "revenue": 1039598.96,
+      "profit": 113170.01,
+      "orders": 1465,
+      "margin_pct": 10.89
+    },
+    {
+      "Department Name": "Fitness",
+      "revenue": 397050.89,
+      "profit": 46538.06,
+      "orders": 2479,
+      "margin_pct": 11.72
+    },
+    {
+      "Department Name": "Discs Shop",
+      "revenue": 228887.73,
+      "profit": 24193.12,
+      "orders": 2026,
+      "margin_pct": 10.57
+    },
+    {
+      "Department Name": "Health and Beauty ",
+      "revenue": 106080.48,
+      "profit": 9493.63,
+      "orders": 362,
+      "margin_pct": 8.95
+    },
+    {
+      "Department Name": "Pet Shop",
+      "revenue": 41524.8,
+      "profit": 3589.26,
+      "orders": 492,
+      "margin_pct": 8.64
+    },
+    {
+      "Department Name": "Book Shop",
+      "revenue": 12587.4,
+      "profit": 883.01,
+      "orders": 405,
+      "margin_pct": 7.02
+    }
+  ],
+  "by_status": [
+    {
+      "Order Status": "COMPLETE",
+      "revenue": 12095314.72,
+      "profit": 1321735.75,
+      "orders": 59491,
+      "margin_pct": 10.93
+    },
+    {
+      "Order Status": "PENDING_PAYMENT",
+      "revenue": 8106697.4,
+      "profit": 843810.24,
+      "orders": 39832,
+      "margin_pct": 10.41
+    },
+    {
+      "Order Status": "PROCESSING",
+      "revenue": 4504063.66,
+      "profit": 494825.87,
+      "orders": 21902,
+      "margin_pct": 10.99
+    },
+    {
+      "Order Status": "CLOSED",
+      "revenue": 4022624.09,
+      "profit": 457981.09,
+      "orders": 19616,
+      "margin_pct": 11.39
+    },
+    {
+      "Order Status": "PENDING",
+      "revenue": 4120532.79,
+      "profit": 435725.85,
+      "orders": 20227,
+      "margin_pct": 10.57
+    },
+    {
+      "Order Status": "ON_HOLD",
+      "revenue": 1981542.67,
+      "profit": 208913.04,
+      "orders": 9804,
+      "margin_pct": 10.54
+    },
+    {
+      "Order Status": "SUSPECTED_FRAUD",
+      "revenue": 825934.94,
+      "profit": 85136.71,
+      "orders": 4062,
+      "margin_pct": 10.31
+    },
+    {
+      "Order Status": "CANCELED",
+      "revenue": 744370.39,
+      "profit": 75345.63,
+      "orders": 3692,
+      "margin_pct": 10.12
+    },
+    {
+      "Order Status": "PAYMENT_REVIEW",
+      "revenue": 383653.65,
+      "profit": 43428.79,
+      "orders": 1893,
+      "margin_pct": 11.32
+    }
+  ],
+  "by_shipping": [
+    {
+      "Shipping Mode": "Standard Class",
+      "revenue": 22022391.46,
+      "profit": 2370454.45,
+      "orders": 107752,
+      "margin_pct": 10.76
+    },
+    {
+      "Shipping Mode": "Second Class",
+      "revenue": 7145444.68,
+      "profit": 750308.17,
+      "orders": 35216,
+      "margin_pct": 10.5
+    },
+    {
+      "Shipping Mode": "First Class",
+      "revenue": 5674369.65,
+      "profit": 643121.92,
+      "orders": 27814,
+      "margin_pct": 11.33
+    },
+    {
+      "Shipping Mode": "Same Day",
+      "revenue": 1942528.52,
+      "profit": 203018.43,
+      "orders": 9737,
+      "margin_pct": 10.45
+    }
+  ],
+  "top_customers": [
+    {
+      "Customer Id": 2641,
+      "Customer Segment": "Consumer",
+      "revenue": 9130.92,
+      "profit": 2441.97,
+      "orders": 43,
+      "margin_pct": 26.74
+    },
+    {
+      "Customer Id": 1657,
+      "Customer Segment": "Consumer",
+      "revenue": 9223.71,
+      "profit": 2196.92,
+      "orders": 42,
+      "margin_pct": 23.82
+    },
+    {
+      "Customer Id": 9833,
+      "Customer Segment": "Consumer",
+      "revenue": 6059.38,
+      "profit": 1938.39,
+      "orders": 24,
+      "margin_pct": 31.99
+    },
+    {
+      "Customer Id": 2626,
+      "Customer Segment": "Consumer",
+      "revenue": 6274.36,
+      "profit": 1928.57,
+      "orders": 27,
+      "margin_pct": 30.74
+    },
+    {
+      "Customer Id": 5004,
+      "Customer Segment": "Home Office",
+      "revenue": 8164.7,
+      "profit": 1917.99,
+      "orders": 45,
+      "margin_pct": 23.49
+    },
+    {
+      "Customer Id": 3735,
+      "Customer Segment": "Corporate",
+      "revenue": 6019.33,
+      "profit": 1906.36,
+      "orders": 27,
+      "margin_pct": 31.67
+    },
+    {
+      "Customer Id": 749,
+      "Customer Segment": "Consumer",
+      "revenue": 7649.38,
+      "profit": 1855.15,
+      "orders": 38,
+      "margin_pct": 24.25
+    },
+    {
+      "Customer Id": 5560,
+      "Customer Segment": "Corporate",
+      "revenue": 6528.21,
+      "profit": 1831.46,
+      "orders": 29,
+      "margin_pct": 28.05
+    },
+    {
+      "Customer Id": 10967,
+      "Customer Segment": "Consumer",
+      "revenue": 5734.41,
+      "profit": 1822.33,
+      "orders": 27,
+      "margin_pct": 31.78
+    },
+    {
+      "Customer Id": 5053,
+      "Customer Segment": "Corporate",
+      "revenue": 7411.32,
+      "profit": 1813.34,
+      "orders": 33,
+      "margin_pct": 24.47
+    }
+  ],
+  "bottom_customers": [
+    {
+      "Customer Id": 1428,
+      "Customer Segment": "Consumer",
+      "revenue": 3883.67,
+      "profit": -3868.56,
+      "orders": 13,
+      "margin_pct": -99.61
+    },
+    {
+      "Customer Id": 14086,
+      "Customer Segment": "Home Office",
+      "revenue": 1500.0,
+      "profit": -3442.5,
+      "orders": 1,
+      "margin_pct": -229.5
+    },
+    {
+      "Customer Id": 18109,
+      "Customer Segment": "Corporate",
+      "revenue": 1500.0,
+      "profit": -3366.0,
+      "orders": 1,
+      "margin_pct": -224.4
+    },
+    {
+      "Customer Id": 14313,
+      "Customer Segment": "Consumer",
+      "revenue": 1500.0,
+      "profit": -3000.0,
+      "orders": 1,
+      "margin_pct": -200.0
+    },
+    {
+      "Customer Id": 18061,
+      "Customer Segment": "Consumer",
+      "revenue": 1500.0,
+      "profit": -2592.0,
+      "orders": 1,
+      "margin_pct": -172.8
+    },
+    {
+      "Customer Id": 14113,
+      "Customer Segment": "Consumer",
+      "revenue": 1500.0,
+      "profit": -2550.0,
+      "orders": 1,
+      "margin_pct": -170.0
+    },
+    {
+      "Customer Id": 14090,
+      "Customer Segment": "Corporate",
+      "revenue": 1500.0,
+      "profit": -2351.25,
+      "orders": 1,
+      "margin_pct": -156.75
+    },
+    {
+      "Customer Id": 14398,
+      "Customer Segment": "Home Office",
+      "revenue": 1500.0,
+      "profit": -2328.0,
+      "orders": 1,
+      "margin_pct": -155.2
+    },
+    {
+      "Customer Id": 14306,
+      "Customer Segment": "Home Office",
+      "revenue": 1500.0,
+      "profit": -2280.0,
+      "orders": 1,
+      "margin_pct": -152.0
+    },
+    {
+      "Customer Id": 14236,
+      "Customer Segment": "Consumer",
+      "revenue": 1500.0,
+      "profit": -2255.25,
+      "orders": 1,
+      "margin_pct": -150.35
+    }
+  ],
+  "top10pct_customer_profit_share_pct": 49.083765464523076,
+  "loss_customers": 4069,
+  "loss_customers_pct": 19.70269223319775,
+  "top_revenue_products": [
+    {
+      "Product Name": "Field & Stream Sportsman 16 Gun Fire Safe",
+      "Category Name": "Fishing",
+      "revenue": 6929653.5,
+      "profit": 756220.76,
+      "orders": 17325,
+      "margin_pct": 10.91
+    },
+    {
+      "Product Name": "Perfect Fitness Perfect Rip Deck",
+      "Category Name": "Cleats",
+      "revenue": 4421143.02,
+      "profit": 493828.3,
+      "orders": 24515,
+      "margin_pct": 11.17
+    },
+    {
+      "Product Name": "Diamondback Women's Serene Classic Comfort Bi",
+      "Category Name": "Camping & Hiking",
+      "revenue": 4118425.42,
+      "profit": 427455.57,
+      "orders": 13729,
+      "margin_pct": 10.38
+    },
+    {
+      "Product Name": "Nike Men's Free 5.0+ Running Shoe",
+      "Category Name": "Cardio Equipment",
+      "revenue": 3667633.2,
+      "profit": 379915.82,
+      "orders": 12169,
+      "margin_pct": 10.36
+    },
+    {
+      "Product Name": "Nike Men's Dri-FIT Victory Golf Polo",
+      "Category Name": "Women's Apparel",
+      "revenue": 3147800.0,
+      "profit": 350421.03,
+      "orders": 21035,
+      "margin_pct": 11.13
+    },
+    {
+      "Product Name": "Pelican Sunstream 100 Kayak",
+      "Category Name": "Water Sports",
+      "revenue": 3099845.0,
+      "profit": 324076.37,
+      "orders": 15500,
+      "margin_pct": 10.45
+    },
+    {
+      "Product Name": "Nike Men's CJ Elite 2 TD Football Cleat",
+      "Category Name": "Men's Footwear",
+      "revenue": 2891757.54,
+      "profit": 311902.82,
+      "orders": 22246,
+      "margin_pct": 10.79
+    },
+    {
+      "Product Name": "O'Brien Men's Neoprene Life Vest",
+      "Category Name": "Indoor/Outdoor Games",
+      "revenue": 2888993.94,
+      "profit": 318451.43,
+      "orders": 19298,
+      "margin_pct": 11.02
+    },
+    {
+      "Product Name": "Under Armour Girls' Toddler Spine Surge Runni",
+      "Category Name": "Shop By Sport",
+      "revenue": 1269082.65,
+      "profit": 126278.51,
+      "orders": 10617,
+      "margin_pct": 9.95
+    },
+    {
+      "Product Name": "Dell Laptop",
+      "Category Name": "Computers",
+      "revenue": 663000.0,
+      "profit": 69656.81,
+      "orders": 442,
+      "margin_pct": 10.51
+    }
+  ],
+  "loss_products": [
+    {
+      "Product Name": "SOLE E35 Elliptical",
+      "Category Name": "Strength Training",
+      "revenue": 29999.85,
+      "profit": -965.12,
+      "orders": 15,
+      "margin_pct": -3.22
+    },
+    {
+      "Product Name": "Bushnell Pro X7 Jolt Slope Rangefinder",
+      "Category Name": "Kids' Golf Clubs",
+      "revenue": 6599.89,
+      "profit": -255.95,
+      "orders": 11,
+      "margin_pct": -3.88
+    },
+    {
+      "Product Name": "SOLE E25 Elliptical",
+      "Category Name": "Basketball",
+      "revenue": 9999.9,
+      "profit": -169.56,
+      "orders": 10,
+      "margin_pct": -1.7
+    }
+  ],
+  "count_loss_products": 3,
+  "count_loss_categories": 0,
+  "discount_bands": [
+    {
+      "DiscBand": "0%",
+      "orders": 10028,
+      "revenue": 2042369.14,
+      "profit": 267412.4,
+      "avg_margin": 0.127,
+      "avg_profit_ratio": 0.127,
+      "loss_share": 0.184,
+      "margin_pct": 13.093
+    },
+    {
+      "DiscBand": "1-5%",
+      "orders": 50143,
+      "revenue": 10215745.61,
+      "profit": 1171682.08,
+      "avg_margin": 0.117,
+      "avg_profit_ratio": 0.121,
+      "loss_share": 0.187,
+      "margin_pct": 11.469
+    },
+    {
+      "DiscBand": "6-10%",
+      "orders": 40116,
+      "revenue": 8173852.12,
+      "profit": 926511.63,
+      "avg_margin": 0.113,
+      "avg_profit_ratio": 0.123,
+      "loss_share": 0.184,
+      "margin_pct": 11.335
+    },
+    {
+      "DiscBand": "11-15%",
+      "orders": 30087,
+      "revenue": 6131787.37,
+      "profit": 625339.12,
+      "avg_margin": 0.102,
+      "avg_profit_ratio": 0.118,
+      "loss_share": 0.189,
+      "margin_pct": 10.198
+    },
+    {
+      "DiscBand": "16-20%",
+      "orders": 40116,
+      "revenue": 8176657.73,
+      "profit": 784061.02,
+      "avg_margin": 0.096,
+      "avg_profit_ratio": 0.117,
+      "loss_share": 0.191,
+      "margin_pct": 9.589
+    },
+    {
+      "DiscBand": ">20%",
+      "orders": 10029,
+      "revenue": 2044322.34,
+      "profit": 191896.72,
+      "avg_margin": 0.095,
+      "avg_profit_ratio": 0.127,
+      "loss_share": 0.185,
+      "margin_pct": 9.387
+    }
+  ],
+  "corr_discount_profitratio": -0.002690810435098698,
+  "corr_discount_margin": -0.02309405318728869,
+  "best_market_category": [
+    {
+      "Market": "Africa",
+      "Category Name": "Tennis & Racquet",
+      "revenue": 3734.17,
+      "profit": 871.39,
+      "margin_pct": 23.34
+    },
+    {
+      "Market": "Pacific Asia",
+      "Category Name": "Cameras ",
+      "revenue": 7684.68,
+      "profit": 1712.66,
+      "margin_pct": 22.29
+    },
+    {
+      "Market": "LATAM",
+      "Category Name": "Soccer",
+      "revenue": 11788.65,
+      "profit": 2409.75,
+      "margin_pct": 20.44
+    },
+    {
+      "Market": "Europe",
+      "Category Name": "Baby ",
+      "revenue": 4844.56,
+      "profit": 986.55,
+      "margin_pct": 20.36
+    },
+    {
+      "Market": "USCA",
+      "Category Name": "Trade-In",
+      "revenue": 8801.13,
+      "profit": 1728.8,
+      "margin_pct": 19.64
+    }
+  ],
+  "worst_market_category": [
+    {
+      "Market": "LATAM",
+      "Category Name": "As Seen on  TV!",
+      "revenue": 7599.24,
+      "profit": -398.52,
+      "margin_pct": -5.24
+    },
+    {
+      "Market": "Africa",
+      "Category Name": "Boxing & MMA",
+      "revenue": 5222.15,
+      "profit": -151.05,
+      "margin_pct": -2.89
+    },
+    {
+      "Market": "Africa",
+      "Category Name": "Fitness Accessories",
+      "revenue": 2659.24,
+      "profit": 1.28,
+      "margin_pct": 0.05
+    },
+    {
+      "Market": "Europe",
+      "Category Name": "Strength Training",
+      "revenue": 51493.53,
+      "profit": 232.84,
+      "margin_pct": 0.45
+    },
+    {
+      "Market": "Africa",
+      "Category Name": "Golf Shoes",
+      "revenue": 5070.0,
+      "profit": 26.94,
+      "margin_pct": 0.53
+    }
+  ]
+}
