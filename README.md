@@ -27,6 +27,12 @@ which customers, products, categories, markets and discount policies *truly* gen
 > Deep-link any page: `http://localhost:8501/?page=customer|product|discount|markets`
 > (re-capture screenshots anytime with `py scripts/take_screenshots.py` while the app is running).
 
+## 📄 Research paper (PDF)
+**[APL_Logistics_Research_Paper.pdf](paper/APL_Logistics_Research_Paper.pdf)** — 9-page paper covering the
+problem statement, dataset & financial validation, five-stage methodology, all profitability findings
+(customer, product, discount, market), dashboard design with screenshots, recommendations, limitations
+and references. Regenerate anytime with `py scripts/build_research_paper.py`.
+
 ## 🔑 Key findings (from the data)
 
 | KPI | Value |
