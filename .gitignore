@@ -1,6 +1,8 @@
-# Dataset (62 MB, keep local — see README "Run the dashboard")
+# Raw dataset (62 MB) stays local; the 8.6 MB gzipped copy in data/ is committed
+# so Streamlit Cloud deploys can load the data straight from the repo.
 APL_Logistics.csv
-data/
+data/*.csv
+!data/APL_Logistics.csv.gz
 *.csv
 !outputs/*.md
 

@@ -57,7 +57,8 @@ py -m pip install -r requirements.txt
 py -m streamlit run app.py
 ```
 Or double-click `run_dashboard.bat`. The app auto-finds the CSV in `Downloads\APL_Logistics.csv`,
-the project folder, or `data\` (override with the `APL_CSV` environment variable).
+the project folder, `data\APL_Logistics.csv.gz` (committed, so **Streamlit Cloud deploys work out of
+the box — set Main file path to `app.py`, branch `main`**), or `data\` (override with `APL_CSV`).
 
 ## Generate the written deliverables
 ```powershell

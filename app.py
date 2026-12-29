@@ -18,7 +18,7 @@ st.set_page_config(page_title="APL Logistics | Profitability Intelligence", page
 
 PALETTE = ["#0ea5a4", "#2563eb", "#f59e0b", "#8b5cf6", "#f43f5e", "#22c55e", "#06b6d4", "#f97316"]
 CANDIDATES = [os.environ.get("APL_CSV", ""), r"C:\Users\LOQ\Downloads\APL_Logistics.csv",
-              "APL_Logistics.csv", "data/APL_Logistics.csv"]
+              "data/APL_Logistics.csv.gz", "APL_Logistics.csv", "data/APL_Logistics.csv"]
 SRC = next((p for p in CANDIDATES if p and os.path.exists(p)), None)
 
 # ---------------------------------------------------------------- data
